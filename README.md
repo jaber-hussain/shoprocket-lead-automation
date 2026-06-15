@@ -1,6 +1,6 @@
 # ShopRocket Lead Automation
 
-An AI-powered sales pipeline automation built for Mavericks United — AI Automation Orientation 2026.
+An AI-powered sales pipeline automation built for Mavericks United - AI Automation Orientation 2026.
 
 ## Challenge
 ShopRocket (e-commerce electronics) was losing **40% of leads** due to slow response times and missed follow-ups.
@@ -22,11 +22,11 @@ Built a fully automated lead capture and nurturing system using n8n + Google Gem
 
 ## Tech Stack
 
-- **n8n** — Workflow orchestration
-- **Google Forms + Sheets** — Lead capture & logging
-- **HubSpot CRM** — Contact management
-- **Google Gemini API** — AI email generation
-- **Gmail** — Email delivery
+- **n8n** - Workflow orchestration
+- **Google Forms + Sheets** - Lead capture & logging
+- **HubSpot CRM** - Contact management
+- **Google Gemini API** - AI email generation
+- **Gmail** - Email delivery
 
 ## Architecture
 Google Form → Google Sheets → n8n Trigger
